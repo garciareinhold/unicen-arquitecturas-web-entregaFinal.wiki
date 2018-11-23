@@ -1,5 +1,9 @@
 A continuación presentamos el diagrama de sistema junto con una descripcion detallada del mismo.
+***
 
+<p align="center">
+  <img  src="https://github.com/garciareinhold/unicen-arquitecturas-web-entregaFinal/blob/master/images-wiki/DiagramaSistema.png">
+</p>
 
 ## Descripción del sistema 
 
