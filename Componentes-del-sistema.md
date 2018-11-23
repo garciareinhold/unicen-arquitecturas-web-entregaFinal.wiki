@@ -1,0 +1,1 @@
+A continuación mostramos como se divide nuestro sistema en componentes, prestando atención también a las conexiones entre ellos, no consideramos necesario incluir todos los componentes del sistema, sólo los necesarios para que se entiendan las relaciones y conexiones entre los mismos, ejemplificando esta secuencia con la entidad Trabajo.
