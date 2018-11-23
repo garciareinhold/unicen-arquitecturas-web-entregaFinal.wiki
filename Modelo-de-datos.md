@@ -1,0 +1,1 @@
+A continuacion, para representar gráficamente el esquema de nuestra base de datos resultante elegimos el diagrama de entidad relacion extendido.
