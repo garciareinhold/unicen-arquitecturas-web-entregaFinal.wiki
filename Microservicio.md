@@ -2,7 +2,7 @@ Nuestro proyecto también cuenta con un microservicio implementado en Java Sprin
 
 **http://localhost:8080/usuarios/trabajo/{id}**
 
-Para el despliegue del mismo servicio, se deberá importar la carpeta **MicroserviceSisCac/** en un proyecto aparte, ya que la misma se encuentra dentro de la carpeta del proyecto entero (asi evitamos tener dos repositorios para la entrega).
+Para el despliegue del mismo servicio, se deberá importar la carpeta **MicroserviceSisCac/** en un proyecto aparte, ya que la misma se encuentra dentro de la carpeta del proyecto entero (así evitamos tener dos repositorios para la entrega).
 
 Para correrlo basta con correr el archivo **MicroApiApplication.java** y luego probar alguna de las dos url habilitadas para el microservicio:
 
