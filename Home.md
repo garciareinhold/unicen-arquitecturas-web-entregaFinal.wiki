@@ -1,7 +1,7 @@
-<h1 align="center"> Arquitecturas Web - TUDAI - Trabajo Práctico Especial <h1>  
+<h1 align="center"> Arquitecturas Web - Trabajo Práctico Especial <h1>  
 
 
-<h2 align="center"> Facultad de Ciencias Exactas<h2>
+<h2 align="center"> Facultad de Ciencias Exactas - TUDAI<h2>
 
 
 <p align="center">
