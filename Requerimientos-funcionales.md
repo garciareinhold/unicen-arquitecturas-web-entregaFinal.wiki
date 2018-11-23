@@ -22,7 +22,7 @@
 
 6. Poder modificar los datos de un usuario ya sea autor o revisor.
 
-7.  Implementar el requerimiento 3 iii como un microservicio.
+7.  Implementar el requerimiento 3 IV como un microservicio.
 
 
     - Utilizando SpringBoot. 
