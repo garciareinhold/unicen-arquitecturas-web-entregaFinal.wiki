@@ -1,4 +1,4 @@
-## Requerimientos funcionales
+## Requerimientos funcionales del sistema CACIC
 
 1. Poder crear usuarios, ya sean revisores o autores de trabajos.
 
