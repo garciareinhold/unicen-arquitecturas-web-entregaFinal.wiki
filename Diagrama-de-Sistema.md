@@ -61,6 +61,13 @@ Luego, el controlador sencillamente se comunica con el servicio de la entidad co
 
 Retornando la información, el flujo termina armando la response correspondiente a la request del usuario, sea exitosa o no. Se arma el JSON de respuesta junto con su status y es devuelto al usuario.
 
+**Algunos ejemplos de los response de los métodos:**
+
+- 200 OK. Respuesta estándar para peticiones correctas.
+- 201 Created. La petición ha sido completada y ha resultado en la creación de un nuevo recurso.
+- 404 Not Found. Recurso no encontrado. Se utiliza cuando el servidor web no encuentra la página o recurso solicitado.
+- 500 Internal Server Error. Es un código comúnmente emitido por aplicaciones empotradas en servidores web, mismas que generan contenido dinámicamente, por ejemplo aplicaciones montadas en IIS o Tomcat, cuando se encuentran con situaciones de error ajenas a la naturaleza del servidor web.
+
 **Para dar un ejemplo sigamos la secuencia:**
 
 1. Se decide obtener los trabajos de un usuario.
