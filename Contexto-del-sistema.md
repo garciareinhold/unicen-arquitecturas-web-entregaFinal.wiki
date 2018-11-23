@@ -5,5 +5,5 @@ A continuación demostramos el diagrama de contexto del sistema CACIC para mostr
 
 
 <p align="center">
-  <img src="https://github.com/garciareinhold/unicen-arquitecturas-web-entregaFinal/blob/master/images-wiki/Diagrama%20contexto.png">
+  <img src="https://github.com/garciareinhold/unicen-arquitecturas-web-entregaFinal/blob/master/images-wiki/Diagrama_contexto.png">
 </p>
