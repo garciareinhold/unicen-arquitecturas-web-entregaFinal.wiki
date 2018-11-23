@@ -1,4 +1,3 @@
-<h1 align="center">Introducción</h1>
 
 En la siguiente documentación nos proponemos a desarrollar la descripcion de los requerimientos del sistema del Congreso Argentino de Ciencias de la Computación, asi como también la explicacion de la arquitectura con la cual desarrollamos el mismo.
 
