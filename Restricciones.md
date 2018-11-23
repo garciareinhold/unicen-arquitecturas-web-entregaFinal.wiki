@@ -1,4 +1,3 @@
-## Restricciones
 
 1. El sistema debe soportar distintos tipos de trabajos de investigación: artículo, resumen y póster. A futuro, podría agregarse algún otro tipo de trabajo.
 
